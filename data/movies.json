@@ -1,0 +1,7 @@
+{
+  "movies": [
+    { "title": "Avengers", "price": 120 },
+    { "title": "Joker", "price": 100 },
+    { "title": "Interstellar", "price": 150 }
+  ]
+}
